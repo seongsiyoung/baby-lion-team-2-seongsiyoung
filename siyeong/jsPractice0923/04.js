@@ -6,7 +6,7 @@
 const fruits = ["사과", "바나나", "오렌지", "포도", "키위"];
 
 console.log(fruits[0]);
-console.log(last[fruits.length - 1]);
+console.log(fruits[fruits.length - 1]);
 
 fruits.push("망고");
 

@@ -7,15 +7,28 @@
 // 3. 새로운 과목을 좋아하는 과목 배열에 추가하기
 // 4. 학생 정보를 모두 출력하기
 const student = {
-  name: "성시영",
-  age: 29,
-  grade: 6,
-  favoriteSubjects: ["수학", "과학"],
+  _name: "성시영",
+  _age: 29,
+  _grade: 6,
+  _favoriteSubjects: ["수학", "과학"],
+  get name() {
+    return this._name;
+  },
+  addAge() {
+    this._age +=1;
+  },
+  addFavoriteSubject(subject) {
+    this._favoriteSubjects.push(subject);
+  },
+  printInfo() {
+    console.log(`제 이름은 ${this._name}이고, 나이는 ${this._age}이며, 좋아하는 과목들은 ${this._favoriteSubjects}입니다.`)
+  }
 };
 
 console.log(student.name);
 
-student.age += 1;
-student.favoriteSubjects.push("영어");
+student.addAge();
 
-console.log(student);
+student.addFavoriteSubject("체육");
+
+student.printInfo();
